@@ -7,13 +7,8 @@ namespace Scraper\ScraperAllocine\Model;
 use Scraper\ScraperAllocine\Model\Miscellaneous\Media;
 use Scraper\ScraperAllocine\Model\Miscellaneous\News;
 
-final class Search
+final class Search extends AbstractSearch
 {
-    public int $count;
-
-    /** @var array<string> */
-    public array $results = [];
-
     /** @var array<Movie> */
     public array $movie = [];
 
@@ -34,8 +29,7 @@ final class Search
 
     /** @var array<News> */
     public array $news = [];
-    public int $page;
-    public int $totalResults;
+
     public string $updated;
 
     public function addMovie(Movie $movie): self

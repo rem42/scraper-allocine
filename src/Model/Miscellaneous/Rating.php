@@ -4,12 +4,12 @@ declare(strict_types=1);
 
 namespace Scraper\ScraperAllocine\Model\Miscellaneous;
 
-use Symfony\Component\Serializer\Annotation\SerializedName;
+use Symfony\Component\Serializer\Attribute\SerializedName;
 
 final class Rating
 {
     public float $note;
 
-    /** @SerializedName("$") */
+    #[SerializedName('$')]
     public int $value;
 }
